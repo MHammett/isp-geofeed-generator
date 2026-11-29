@@ -7,7 +7,7 @@ name = "isp-geofeed-generator"
 version = "0.3.0"
 description = "Generate and safely publish ISP geofeeds from billing and IPAM platforms"
 requires-python = ">=3.11"
-dependencies = ["PyYAML==6.0.3"]
+dependencies = ["PyYAML==6.0.4"]
 license = "MIT AND LGPL-2.1-only"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
 
